@@ -14,10 +14,9 @@ def analyze_array(n: int, values: list[int]) -> None:
     minimum = int(np.min(arr))
     mean = float(np.mean(arr))
 
-    # Elements at odd indices: 1, 3, 5, ...
+ 
     odd_index_elements = arr[1::2]
 
-    # Vectorized addition of 5 to every element
     plus_five = arr + 5
 
     print(f"Maximum: {maximum}")
